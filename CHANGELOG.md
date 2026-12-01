@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.8](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v3.0.7...plugin-heroku-repo-v3.0.8) (2026-12-01)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#246](https://github.com/heroku/heroku-repo/issues/246)) ([5147c29](https://github.com/heroku/heroku-repo/commit/5147c29c5db4339061a8bdada0ef9f0d5a616cd3))
+* bump ws from 8.21.3 to 8.23.1 ([#247](https://github.com/heroku/heroku-repo/issues/247)) ([83c5659](https://github.com/heroku/heroku-repo/commit/83c5659022cba73d388c76029547d2f3710ec52d))
+
 ## [3.0.7](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v3.0.6...plugin-heroku-repo-v3.0.7) (2026-11-20)
 
 
