@@ -16,7 +16,7 @@
     "bytes": "^3.1.2",
     "debug": "^4.4.0",
     "smooth-progress": "^1.1.0",
-    "tar": "^7.0.0"
+    "tar": "^8.1.5"
   },
   "devDependencies": {
     "@heroku-cli/schema": "^2.0.0",
@@ -24,7 +24,6 @@
     "@types/bytes": "^3.1.4",
     "@types/debug": "^4.1.12",
     "@types/node": "^26.6.5",
-    "@types/tar": "^7.0.87",
     "@vitest/coverage-v8": "^5.0.5",
     "eslint": "^9",
     "eslint-config-oclif": "^6.0.144",
@@ -36,7 +35,7 @@
     "vitest": "^5.0.5"
   },
   "engines": {
-    "node": ">= 20"
+    "node": ">= 22"
   },
   "homepage": "https://github.com/heroku/heroku-repo",
   "keywords": [
