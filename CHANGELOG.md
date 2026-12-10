@@ -1,5 +1,20 @@
 # Changelog
 
+## [4.0.0](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v3.0.7...plugin-heroku-repo-v4.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* drops Node 20 support; tar 8 requires Node >= 22.
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#246](https://github.com/heroku/heroku-repo/issues/246)) ([5147c29](https://github.com/heroku/heroku-repo/commit/5147c29c5db4339061a8bdada0ef9f0d5a616cd3))
+* bump fast-xml-parser from 5.12.0 to 5.12.1 ([#249](https://github.com/heroku/heroku-repo/issues/249)) ([1d400df](https://github.com/heroku/heroku-repo/commit/1d400dfadd229c8c9b1696cc7fbc992afcdc3a77))
+* bump tar from 7.5.22 to 8.1.5 and require node &gt;= 22 ([#245](https://github.com/heroku/heroku-repo/issues/245)) ([48180ba](https://github.com/heroku/heroku-repo/commit/48180bace9498db2266334e3c7c3fc2b5b1b80d5))
+* bump ws from 8.21.3 to 8.23.1 ([#247](https://github.com/heroku/heroku-repo/issues/247)) ([83c5659](https://github.com/heroku/heroku-repo/commit/83c5659022cba73d388c76029547d2f3710ec52d))
+* override minimatch and glob to patched majors (security) ([#250](https://github.com/heroku/heroku-repo/issues/250)) ([2b3b467](https://github.com/heroku/heroku-repo/commit/2b3b4676d02ec22b77648cb55cb596dd079a0760))
+
 ## [3.0.7](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v3.0.6...plugin-heroku-repo-v3.0.7) (2026-11-20)
 
 
