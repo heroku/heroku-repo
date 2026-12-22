@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.1](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v4.0.0...plugin-heroku-repo-v4.0.1) (2026-12-22)
+
+
+### Dependencies
+
+* bump semver ([#252](https://github.com/heroku/heroku-repo/issues/252)) ([8ebf196](https://github.com/heroku/heroku-repo/commit/8ebf1964e36607bd2560cdf000755fd4a9e6b845))
+
 ## [4.0.0](https://github.com/heroku/heroku-repo/compare/plugin-heroku-repo-v3.0.7...plugin-heroku-repo-v4.0.0) (2026-12-10)
 
 
