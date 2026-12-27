@@ -26,7 +26,7 @@
     "@types/node": "^26.6.5",
     "@vitest/coverage-v8": "^5.0.5",
     "eslint": "^9",
-    "eslint-config-oclif": "^6.0.144",
+    "eslint-config-oclif": "^7.1.11",
     "nock": "^14.0.0",
     "oclif": "^4.23.14",
     "rimraf": "^6.1.3",
